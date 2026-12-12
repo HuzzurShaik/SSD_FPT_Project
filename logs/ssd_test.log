@@ -1,0 +1,13 @@
+
+[10:00:01] INFO: SSD detected successfully
+[10:00:05] INFO: Firmware version: 2.5.1
+[10:00:10] INFO: Starting read test
+[10:00:15] PASS: Read test completed
+[10:01:00] ERROR: DEVICE_NOT_FOUND
+[10:01:05] INFO: Starting write test
+[10:01:10] ERROR: TIMEOUT
+[10:01:15] ERROR: SCRIPT_ERROR
+[10:01:20] INFO: Test execution completed
+[10:02:00] ERROR: FIRMWARE_VALIDATION_FAILED
+[10:03:00] ERROR: SYSTEM_NOT_RESPONDING
+[10:04:00] ERROR: PYTHON_EXCEPTION

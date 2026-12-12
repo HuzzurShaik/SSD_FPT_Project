@@ -1,0 +1,7 @@
+
+{
+    "total_systems": 150,
+    "minimum_read_speed": 3000,
+    "expected_firmware": "2.5.1",
+    "simulate_failure_system": "SSD_025"
+}
