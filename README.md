@@ -1,5 +1,5 @@
 # SSD_FPT_Project
-Simulated SSD Firmware Validation and Test Automation Project
+SSD Firmware Validation Project - Updated by GitHub
 
 Git and GitHub practice completed.
 Learning SSD FPT automation.
