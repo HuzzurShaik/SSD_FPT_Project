@@ -8,3 +8,6 @@ Practicing Git fetch and remote tracking.
 
 Team Collaboration Practice
 Multiple developers working on SSD FPT automation.
+
+Local Developer Update
+Working on SSD test automation using Python.
