@@ -11,3 +11,6 @@ Multiple developers working on SSD FPT automation.
 
 Local Developer Update
 Working on SSD test automation using Python.
+
+Remote Developer Update
+Adding new SSD firmware validation test cases.
