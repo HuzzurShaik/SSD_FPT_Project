@@ -8,3 +8,6 @@ Practicing Git fetch and remote tracking.
 
 Team Collaboration Practice
 Multiple developers working on SSD FPT automation.
+
+Remote Developer Update
+Adding new SSD firmware validation test cases.
